@@ -10,6 +10,5 @@ pyinstaller
 psutil
 pycaw
 comtypes
-pyaudio
 keyboard
 pycryptodome
